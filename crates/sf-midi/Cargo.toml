@@ -1,0 +1,15 @@
+[package]
+name = "sf-midi"
+version = "0.1.0"
+edition = "2021"
+description = "Read and write Standard MIDI Files in pure Rust: formats 0 and 1, the notes a file plays with their pitch bends, and MPE for bent notes. No dependencies."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/dylanferreira0/sonic-forge"
+homepage = "https://github.com/dylanferreira0/sonic-forge/tree/main/crates/sf-midi"
+documentation = "https://docs.rs/sf-midi"
+readme = "README.md"
+keywords = ["midi", "smf", "mpe", "music", "parser"]
+categories = ["multimedia::audio", "parser-implementations", "encoding"]
+
+[dependencies]
+

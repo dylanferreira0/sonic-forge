@@ -1,0 +1,15 @@
+[package]
+name = "sf-theory"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic music theory in pure Rust with no dependencies: notes, intervals, scales, chords and chord recognition, key estimation, Roman numerals, transposition and quantisation."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/dylanferreira0/sonic-forge"
+homepage = "https://github.com/dylanferreira0/sonic-forge/tree/main/crates/sf-theory"
+documentation = "https://docs.rs/sf-theory"
+readme = "README.md"
+keywords = ["music", "theory", "chords", "scales", "midi"]
+categories = ["multimedia::audio"]
+
+[dependencies]
+

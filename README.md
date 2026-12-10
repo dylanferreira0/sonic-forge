@@ -8,8 +8,8 @@ effects. Or you can tell Rocky what you want ("put one reverb on the vocal and t
 the pad move left and right", "plan a house track at 124") and watch him do it, step by step.
 Every request he does is one undo.
 
-> **Status:** in active development, Windows only for now, not released yet. This page shows the
-> project; a few of its building blocks are open source (below).
+> **Status:** in active development, Windows only for now, not released yet. This repository shows
+> the project, and holds four of its building blocks as open-source Rust libraries (below).
 
 ![The main window: arrangement, piano roll, mixer and instrument panel](images/daw-overview.png)
 
@@ -57,18 +57,32 @@ Every request he does is one undo.
 
 ## Open source parts
 
-These pieces of Sonic Forge are open source, under MIT or Apache-2.0, and ready to use in your own
-Rust projects:
+Four pieces of Sonic Forge live in this repository as open-source Rust libraries, under MIT or
+Apache-2.0, ready to use in your own projects:
 
 | Crate | What it is |
 | --- | --- |
-| [sf-midi](https://github.com/dylanferreira0/sf-midi) | Read and write Standard MIDI Files, notes and pitch bends, MPE output. No dependencies. |
-| [sf-flac](https://github.com/dylanferreira0/sf-flac) | A lossless FLAC encoder, written from the spec. No dependencies. |
-| [sf-meter](https://github.com/dylanferreira0/sf-meter) | Loudness (LUFS, EBU R128), true peak, stereo and spectrum measurements. |
-| [sf-theory](https://github.com/dylanferreira0/sf-theory) | Music theory: notes, scales, chords, chord recognition, key estimation. No dependencies. |
+| [sf-midi](crates/sf-midi) | Read and write Standard MIDI Files, notes and pitch bends, MPE output. No dependencies. |
+| [sf-flac](crates/sf-flac) | A lossless FLAC encoder, written from the spec. No dependencies. |
+| [sf-meter](crates/sf-meter) | Loudness (LUFS, EBU R128), true peak, stereo and spectrum measurements. |
+| [sf-theory](crates/sf-theory) | Music theory: notes, scales, chords, chord recognition, key estimation. No dependencies. |
+
+Add one to a project straight from GitHub (crates.io versions to follow):
+
+```toml
+[dependencies]
+sf-theory = { git = "https://github.com/dylanferreira0/sonic-forge" }
+```
+
+Each library's page has a quick start and examples you can run, such as:
+
+```sh
+cargo run -p sf-meter --release --example loudness -- song.wav   # LUFS and true peak of a WAV
+cargo run -p sf-theory --example key -- A C E G                  # "Am7", and the likely key
+```
 
 The rest of the app is closed source while it is in development.
 
 ## Contact
 
-Made by Dylan Ferreira. Questions or ideas: open an issue on one of the repositories above.
+Made by Dylan Ferreira. Questions or ideas: open an issue here.

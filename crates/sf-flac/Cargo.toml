@@ -1,0 +1,15 @@
+[package]
+name = "sf-flac"
+version = "0.1.0"
+edition = "2021"
+description = "A lossless FLAC encoder in pure Rust with no dependencies: 16 or 24 bit, 1 to 8 channels, files that decode back sample for sample."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/dylanferreira0/sonic-forge"
+homepage = "https://github.com/dylanferreira0/sonic-forge/tree/main/crates/sf-flac"
+documentation = "https://docs.rs/sf-flac"
+readme = "README.md"
+keywords = ["flac", "audio", "encoder", "lossless", "codec"]
+categories = ["multimedia::audio", "multimedia::encoding", "encoding"]
+
+[dependencies]
+

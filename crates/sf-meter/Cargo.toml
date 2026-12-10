@@ -1,0 +1,18 @@
+[package]
+name = "sf-meter"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic audio measurements in pure Rust: ITU-R BS.1770 / EBU R128 loudness (momentary, short-term, integrated, LRA), true peak, RMS, stereo correlation and width, and a 10-band spectrum."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/dylanferreira0/sonic-forge"
+homepage = "https://github.com/dylanferreira0/sonic-forge/tree/main/crates/sf-meter"
+documentation = "https://docs.rs/sf-meter"
+readme = "README.md"
+keywords = ["loudness", "lufs", "ebu-r128", "true-peak", "audio"]
+categories = ["multimedia::audio"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+serde_json = "1"
