@@ -31,8 +31,10 @@ Every request he does is one undo.
   Video Studio for sound design on motion graphics.
 
 **Rocky, the producer**
-- Talk or type. Rocky drives the app through **147 tools** over the Model Context Protocol, so
-  everything he does is something you could do by hand.
+- **Bring your own Claude.** Rocky runs on your own Claude account: you connect it, and the app's
+  MCP server gives it **147 tools** to drive the app. Sonic Forge ships no AI key of its own, and
+  any assistant that speaks the Model Context Protocol can connect the same way.
+- Talk or type. Everything Rocky does is something you could do by hand.
 - He reads the song before he acts: tempo, key, chords, sections and what each part plays.
 - He shows each step as he works, can be stopped at any point, and keeps to the tracks you put
   in his "Working on" panel.
@@ -48,8 +50,8 @@ Every request he does is one undo.
 - **Engine:** Rust (35 crates), with a C++ DSP core for the synth. Real-time audio with no
   allocation, locks or unbounded loops on the audio thread, checked by tests.
 - **Window:** Tauri with React and TypeScript.
-- **Rocky:** runs on Claude (Anthropic) through an MCP server of the app's own, plus small models
-  of the project's own for things like grooves and sound design.
+- **Rocky:** your own Claude, connected through the app's MCP server, plus small models of the
+  project's own for things like grooves and sound design.
 - **Tests:** about 4,100 Rust tests, 1,500 window tests, and 21 end-to-end scripts that drive the
   real app before every release.
 
@@ -67,7 +69,7 @@ Apache-2.0, ready to use in your own projects:
 | [sf-meter](crates/sf-meter) | Loudness (LUFS, EBU R128), true peak, stereo and spectrum measurements. |
 | [sf-theory](crates/sf-theory) | Music theory: notes, scales, chords, chord recognition, key estimation. No dependencies. |
 
-Add one to a project straight from GitHub (crates.io versions to follow):
+Add one to a project straight from GitHub:
 
 ```toml
 [dependencies]
