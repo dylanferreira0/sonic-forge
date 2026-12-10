@@ -31,9 +31,10 @@ Every request he does is one undo.
   Video Studio for sound design on motion graphics.
 
 **Rocky, the producer**
-- **Bring your own Claude.** Rocky runs on your own Claude account: you connect it, and the app's
-  MCP server gives it **147 tools** to drive the app. Sonic Forge ships no AI key of its own, and
-  any assistant that speaks the Model Context Protocol can connect the same way.
+- **Users bring their own Claude.** Each person who uses Sonic Forge connects their own Claude
+  account, and the app's MCP server gives it **147 tools** to drive the app. The app comes with no
+  AI account or key of its own, and any assistant that speaks the Model Context Protocol can
+  connect the same way.
 - Talk or type. Everything Rocky does is something you could do by hand.
 - He reads the song before he acts: tempo, key, chords, sections and what each part plays.
 - He shows each step as he works, can be stopped at any point, and keeps to the tracks you put
@@ -50,8 +51,8 @@ Every request he does is one undo.
 - **Engine:** Rust (35 crates), with a C++ DSP core for the synth. Real-time audio with no
   allocation, locks or unbounded loops on the audio thread, checked by tests.
 - **Window:** Tauri with React and TypeScript.
-- **Rocky:** your own Claude, connected through the app's MCP server, plus small models of the
-  project's own for things like grooves and sound design.
+- **Rocky:** each user's own Claude, connected through the app's MCP server, plus small models of
+  the project's own for things like grooves and sound design.
 - **Tests:** about 4,100 Rust tests, 1,500 window tests, and 21 end-to-end scripts that drive the
   real app before every release.
 
