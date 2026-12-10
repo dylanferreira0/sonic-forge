@@ -91,8 +91,8 @@ impl Histogram {
         let rank = |fraction: f64| -> f64 {
             let target = (fraction * (n2 - 1) as f64).round() as u64;
             let mut seen = 0u64;
-            for i in start..BINS {
-                seen += self.count[i] as u64;
+            for (i, &count) in self.count.iter().enumerate().take(BINS).skip(start) {
+                seen += count as u64;
                 if seen > target {
                     return MIN_LUFS + (i as f64 + 0.5) * BIN;
                 }
