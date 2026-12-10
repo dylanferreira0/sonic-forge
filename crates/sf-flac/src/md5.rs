@@ -119,11 +119,10 @@ impl Md5 {
             self.block(&block);
             self.pending_len = 0;
         }
-        let mut chunks = data.chunks_exact(64);
-        for chunk in &mut chunks {
-            self.block(chunk.try_into().unwrap());
+        let (blocks, rest) = data.as_chunks::<64>();
+        for block in blocks {
+            self.block(block);
         }
-        let rest = chunks.remainder();
         self.pending[..rest.len()].copy_from_slice(rest);
         self.pending_len = rest.len();
     }
